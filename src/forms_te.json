@@ -1,0 +1,1272 @@
+[
+  {
+    "name": "ఆధార్ డొమిసైల్-సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Aadhaar Domicile-Certificate Application Form.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "ఆధార్ బ్యాంక్ eKYC అప్డేషన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Aadhaar [Bank-eKYC Updation] Application Form.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "ఆధార్ నమోదు మరియు నవీకరణ (5-18 సంవత్సరాలు)",
+    "file": "forms/Aadhaar-Enrolment-and-Update [5-18 years] Application Form.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "ఆధార్ నమోదు మరియు నవీకరణ (18 సంవత్సరాలు పైబడినవారు)",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Above 18-years] Application Form.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "ఆధార్ నమోదు మరియు నవీకరణ (5 సంవత్సరాల లోపు వారు)",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Below-5-years] Application Form.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "ఆధార్ నమోదు / నవీకరణ కోసం చిరునామా సర్టిఫికేట్",
+    "file": "forms/Address-Certificate-for-Aadhar-EnrollmentUpdate-Application-Form.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "ఆధార్ నమోదు మరియు నవీకరణ కోసం సహాయక పత్రాల జాబితా",
+    "file": "forms/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "రైస్ కార్డులో తప్పుడు ఆధార్ దిద్దుబాటు",
+    "file": "forms/Wrong-Aadhaar-Correction-in-Rice-Card.pdf",
+    "category": "ఆధార్"
+  },
+  {
+    "name": "4F-లైన్ [భూమి కొలతలు] అప్లికేషన్ ఫారమ్",
+    "file": "forms/4F-Line [Land measurements] Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "వ్యవసాయ ఆదాయ సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Agricultural income Certificate Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "వ్యవసాయ భూమి విలువ సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Agricultural-Land-Value-Certificate Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "లేఅవుట్‌లకు అప్రోచ్ రోడ్ల నిర్మాణానికి ప్రభుత్వ భూమి కేటాయింపు (జి.ఓ.ఎం.ఎస్.304)",
+    "file": "forms/Allotment_of_Govt_Land_for_Laying_of_approach_roads_to_the_layouts (GO.MS.304) Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "కంప్యూటరైజ్డ్ అడంగల్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Computerised Adangal Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "ప్రస్తుత అడంగల్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Current Adangal Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "పంట సాగుదారుల హక్కుల కార్డు (సిసిఆర్సి) అప్లికేషన్ ఫారమ్ (ఇంగ్లీష్)",
+    "file": "forms/Crop-Cultivator Rights Card [CCRC]-APPLICATION-FORM(english).pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "పంట సాగుదారుల హక్కుల కార్డు (సిసిఆర్సి) అప్లికేషన్ ఫారమ్ (తెలుగు)",
+    "file": "forms/Crop-Cultivator Rights Card [CCRC]-APPLICATION-FORM(Telugu).pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "ఇ-పాస్‌బుక్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/E-Pass-Book Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "గ్రామ సర్వేయర్ అప్లికేషన్ ద్వారా ఎండార్స్‌మెంట్ సర్టిఫికేట్",
+    "file": "forms/Endorsement-Certificate-by-Village-Surveyor Application.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "ఎఫ్-లైన్ [భూమి కొలతలు] కొత్త అప్లికేషన్ ఫారమ్",
+    "file": "forms/F-line [Land measurements] New-application-form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "భూమి కేటాయింపు పథకం (జి.ఓ.ఎం.ఎస్. నం.225) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Land-Allotment-Scheme-GOMS-No-225-Application-form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "భూమి మార్పిడి (కొత్త జి.ఓ. ఎం.ఎస్. నం.98) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Land-Conversion-New-GO-MS-No-98-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "వ్యవసాయేతర భూమిలోకి భూమి మార్పిడి (జి.ఓ.ఎం.ఎస్.నం.227) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Land-Conversion-to Non Agricultural Land [GOMS.No.227] Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "భూమి రికార్డులలో మొబైల్ నంబర్ మరియు పట్టాదార్ ఆధార్ సీడింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Mobile Number and Pattadar Aadhaar Seeding In Land Records Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "మ్యుటేషన్ మరియు టైటిల్ డీడ్ కమ్ పట్టాదార్ పాస్‌బుక్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Mutation-and-Title-Deed-Cum-Pattadar-PassBook-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "దిద్దుబాట్ల కోసం మ్యుటేషన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Mutation-For-Corrections-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "మ్యుటేషన్స్ చెక్‌లిస్ట్ ఫారమ్",
+    "file": "forms/Mutations_CheckList Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "పంట నమోదు (ఫారం రిజిస్ట్రేషన్) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Panta-Namodu-Application-Form (or) Farm-Registration-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "పట్టా సబ్-డివిజన్ ఆటో మ్యుటేషన్ ప్రాసెస్ ఫారమ్",
+    "file": "forms/Patta sub-division Auto Mutation process Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "వ్యవసాయ/తాగునీటి బావి తవ్వకానికి అనుమతి అప్లికేషన్ ఫారమ్",
+    "file": "forms/Permission for Digging a Agricultural well Drinking Water Well Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "అధికార సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Possession-Certificate-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "ఆర్.ఓ.ఆర్.-1బి అప్లికేషన్ ఫారమ్",
+    "file": "forms/ROR-1B-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "గ్రామీణ ఇంటి స్థలం పట్టా అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rural-House-Site-Patta-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "టైటిల్ డీడ్ కమ్ పట్టాదార్ పాస్‌బుక్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Title Deed cum Pattadar Pass Book Application Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "పట్టణ ఇంటి స్థలం పట్టా అప్లికేషన్ ఫారమ్",
+    "file": "forms/Urban-House-Site-Patta-Application-Form.pdf",
+    "category": "భూమి మరియు వ్యవసాయం"
+  },
+  {
+    "name": "పుట్టిన దరఖాస్తు ఫారమ్ (సి.ఆర్.ఎస్.)",
+    "file": "forms/Birth-application-form-crs.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "జనన ధృవీకరణ పత్రం దిద్దుబాట్లు (సి.డి.ఎం.ఏ.) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Birth-Certificate Corrections [CDMA] Application Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "జనన ధృవీకరణ పత్రం సి.డి.ఎం.ఏ. అప్లికేషన్ ఫారమ్",
+    "file": "forms/Birth-Certificate-CDMA Application Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "జనన ధృవీకరణ పత్రం (మాన్యువల్) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Birth-Certificate[Manual]-Application-Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం దరఖాస్తు (సి.ఆర్.ఎస్.)",
+    "file": "forms/Death certificate-Application[CRS]-Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం దిద్దుబాట్లు (సి.డి.ఎం.ఏ.) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Death CertificateCorrections [CDMA] Application Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం సి.డి.ఎం.ఏ. అప్లికేషన్ ఫారమ్",
+    "file": "forms/Death-Certificate-CDMA Application Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం మాన్యువల్ ఫారమ్",
+    "file": "forms/Death-Certificate-Manual-Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "జనన ధృవీకరణ పత్రం ఆలస్య నమోదు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Late Registration of Birth Certificate-Application Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం ఆలస్య నమోదు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Late-Registration-of-Death Certificate-Application-Form.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "జనన మరియు మరణ ధృవీకరణ పత్రం కోసం ఎన్.ఓ.సి. దరఖాస్తు",
+    "file": "forms/NOC for Birth and Death certificate-Application.pdf",
+    "category": "జనన మరియు మరణ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "కుల ధృవీకరణ పత్రం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Caste certificate-Application-Form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "కుల-ఆదాయ ఓ.బి.సి. ఉమ్మడి అప్లికేషన్ ఫారమ్",
+    "file": "forms/Caste-Income-OBC Common Application-Form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "కుల-ఆదాయ ఓ.బి.సి. చెక్‌లిస్ట్",
+    "file": "forms/Caste-Income-OBC-Check-List.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "ఇ.బి.సి. సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/EBC-Certificate-Application-Form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "ఓ.బి.సి. సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/OBC certificate Application-form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "ఆదాయ సభ్యుడు లేని సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/No Earning Member Certificate Application Form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "ఆస్తి లేని సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/No Property Certificate Application Form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "ఆదాయ సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Income certificate Application-form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "కుటుంబ సభ్యుడు సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Family-Memeber-Certificate-Application-Form.pdf",
+    "category": "కులం మరియు ఆదాయ ధృవీకరణ పత్రాలు"
+  },
+  {
+    "name": "కొత్త రైస్ కార్డ్ లేదా రేషన్ కార్డ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/New-Rice-Card-or-Ration-Card-Application-Form-1.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డ్ చిరునామా మార్పు దరఖాస్తు",
+    "file": "forms/Rice-Card-Address-Change-Application.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డ్ వివరాలు మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-Details-Change-Application-Form.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ సభ్యుడు చేర్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Addition-Application-Form.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ సభ్యుడు తొలగింపు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Deletion-Application-Form.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ విభజన అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Split-Application-Form-1.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ లొంగిపోవడం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Surrender-Application-Form.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డ్ అప్లికేషన్ ఫారమ్‌లో సభ్యుడు తొలగింపు",
+    "file": "forms/Member-Deletion-in-Rice-Card-Application-Form.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "రైస్ కార్డులో తప్పుడు ఆధార్ దిద్దుబాటు",
+    "file": "forms/Wrong-Aadhaar-Correction-in-Rice-Card.pdf",
+    "category": "రేషన్ / రైస్ కార్డ్"
+  },
+  {
+    "name": "ఏ.పి.సి.పి.డి.సి.ఎల్. కొత్త కనెక్షన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/APCPDCL- New Connection Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఏ.పి.సి.పి.డి.సి.ఎల్. వినియోగదారుల హక్కులు",
+    "file": "forms/CONSUMER-RIGHTS-APCPDCL.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "సి.పి.డి.సి.ఎల్. హెచ్.వి.డి.ఎస్. రిజిస్ట్రేషన్ ఫారమ్",
+    "file": "forms/CPDCL-HVDS Registration Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఏ.పి.సి.పి.డి.సి.ఎల్. ఎల్.టి. అప్లికేషన్ ఫారమ్",
+    "file": "forms/LT-Application-Form-APCPDCL.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఏ.పి.సి.పి.డి.సి.ఎల్. మీటరింగ్, బిల్లింగ్ మరియు ఫిర్యాదుల ఫారమ్",
+    "file": "forms/Metering-Billing-and-other-Complaints-form APCPDCL Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. వర్గం మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Category-Change-Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. వినియోగదారుల ఫిర్యాదుల అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Consumer Complaints Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. లోడ్ మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Load-Change Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. పేరు మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Name Change Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. కొత్త కనెక్షన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL New-Connection-Application-Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఎస్.పి.డి.సి.ఎల్. వర్గం మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/SPDCL Category-Change Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఎస్.పి.డి.సి.ఎల్. వర్గం లోడ్ మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/SPDCL Category-Load-Change Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఎస్.పి.డి.సి.ఎల్. ఎల్.టి. లేదా హెచ్.టి. శీర్షిక బదిలీ సేవ అప్లికేషన్ ఫారమ్",
+    "file": "forms/SPDCL LT or HT Title-Transfer-service Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఎస్.పి.డి.సి.ఎల్. మీటరింగ్, బిల్లింగ్ మరియు ఫిర్యాదుల ఫారమ్",
+    "file": "forms/SPDCL Metering2CBilling-and-other-Complaints-form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఎస్.పి.డి.సి.ఎల్. పేరు మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/SPDCL Name-Change Application Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఎస్.పి.డి.సి.ఎల్. కొత్త కనెక్షన్ ఎల్.టి. అప్లికేషన్ ఫారమ్",
+    "file": "forms/SPDCL New Connection [LT] -Application-Form.pdf",
+    "category": "విద్యుత్"
+  },
+  {
+    "name": "ఎ.పి. ఫీజు తిరిగి చెల్లింపు ఆర్.టి.ఎఫ్.ఎం.టి.ఎఫ్. ఐదు దశల ధృవీకరణ ఫారమ్",
+    "file": "forms/AP-Fee-Reimbursement-RTFMTF-FIVE-STEP-VERIFICATION-Form.pdf",
+    "category": "విద్య"
+  },
+  {
+    "name": "జాబ్ కార్డ్ దరఖాస్తు",
+    "file": "forms/Job-Card-Application-1.pdf",
+    "category": "విద్య"
+  },
+  {
+    "name": "విద్యార్థి తిరిగి చెల్లింపు ట్యూషన్ ఫీజు (ఆర్.టి.ఎఫ్.) 6 దశల అప్లికేషన్ ఫారమ్",
+    "file": "forms/Student Reimbursement Tution Fee [RTF] 6 step Application Form.pdf",
+    "category": "విద్య"
+  },
+  {
+    "name": "తల్లికి వందనం గ్రీవెన్స్ ఫారమ్",
+    "file": "forms/Talliki vandhanam grievance form.pdf",
+    "category": "విద్య"
+  },
+  {
+    "name": "[చంద్రన్న-భీమా] వికలాంగ సహాయక అప్లికేషన్ ఫారమ్",
+    "file": "forms/[CHANDRANNA-BIMA] Disability-Relief-Application-Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[చంద్రన్న-భీమా] విచారణ నివేదిక అప్లికేషన్ ఫారమ్",
+    "file": "forms/[CHANDRANNA-BIMA] Enquiry-Report Application Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[చంద్రన్న-భీమా] ప్రమాద మరణం కోసం అప్లికేషన్ ఫారమ్",
+    "file": "forms/[CHANDRANNA-BIMA] For Accidental-Death Application-Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[చంద్రన్న-భీమా] మరణం కోసం అప్లికేషన్ ఫారమ్",
+    "file": "forms/[CHANDRANNA-BIMA] For death Application Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[చంద్రన్న-భీమా] అంత్యక్రియల ఖర్చులకు రూ. 10,000 అప్లికేషన్ ఫారమ్",
+    "file": "forms/[CHANDRANNA-BIMA] Rs-10000 For Funaral-charges Application Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[ఎన్.టి.ఆర్.-భరోసా] చెప్పుల కుట్టువారి సంక్షేమం అప్లికేషన్ ఫారమ్",
+    "file": "forms/[NTR-Bharosa] Cobbler-Welfare-Application Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[ఎన్.టి.ఆర్.-భరోసా] డప్పు కళాకారుల అప్లికేషన్ ఫారమ్",
+    "file": "forms/[NTR-Bharosa] Dappu-Artists-Application-Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[ఎన్.టి.ఆర్.-భరోసా] డప్పు కళాకారుల స్వీయ ప్రకటన ఫారమ్",
+    "file": "forms/[NTR-Bharosa] Dappu-Artists-Self-Declaration-Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[ఎన్.టి.ఆర్.-భరోసా] పించన్ ఫీల్డ్ ధృవీకరణ అప్లికేషన్ ఫారమ్",
+    "file": "forms/[NTR-Bharosa] Pension-Field-Verification Application Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[ఎన్.టి.ఆర్.-భరోసా] ఒంటరి మహిళల సంక్షేమం అప్లికేషన్ ఫారమ్",
+    "file": "forms/[NTR-Bharosa] Single-Women-Welfare Application Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "[ఎన్.టి.ఆర్.-భరోసా]-పించన్-అప్లికేషన్-ఫారమ్",
+    "file": "forms/[NTR-Bharosa]-Pension-Application-Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "పి.ఎం.-కిసాన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/PM-Kisan-Application-Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "సీనియర్ సిటిజన్ కార్డ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Senior-Citizen-Card-Application-Form.pdf",
+    "category": "పించన్లు మరియు సంక్షేమం"
+  },
+  {
+    "name": "మరమ్మత్తు లైసెన్స్ అప్లికేషన్ ఫారమ్ కోసం మార్పు",
+    "file": "forms/Alteration-for-Repairing-License Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "డీలర్ లైసెన్స్ అప్లికేషన్ ఫారమ్ మార్పు",
+    "file": "forms/Alteration-of-Dealer-licence Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "తయారీ లైసెన్స్ అప్లికేషన్ ఫారమ్ మార్పు",
+    "file": "forms/Alteration-of-Manufacture-License Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "మానవశక్తి అశ్వశక్తి అప్లికేషన్ ఫారమ్‌లో సవరణలు",
+    "file": "forms/amendments-in-Manpower-Horse-powerApplication-Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "డీలింగ్ లైసెన్స్ మంజూరు కోసం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Application-for-Grant-of-Licence-Dealing Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "క్రాకర్ లైసెన్స్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Cracker License Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "ఎఫ్.పి. షాప్ డీలర్‌షిప్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/FP-shop-dealership Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "మరమ్మత్తు లైసెన్స్ మంజూరు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Grant-of-repairing-license Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "కార్మిక అప్లికేషన్ ఫారమ్ కింద స్థాపన యొక్క ఇంటిగ్రేటెడ్ రిజిస్ట్రేషన్",
+    "file": "forms/Integrated_Registration_of_Establishment_under_Labour Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "ఆర్మ్ లైసెన్స్ జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Issue-of-Arm-License Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "పునరుద్ధరణ లైసెన్స్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Renewal License Application-Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "సినిమా లైసెన్స్ పునరుద్ధరణ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Renewal of Cinema Licence Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "షాప్ రిజిస్ట్రేషన్ స్వీయ ప్రకటన ఫారమ్",
+    "file": "forms/Shop Registration-Self-Declaration Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "షాప్ రిజిస్ట్రేషన్ ఫారమ్",
+    "file": "forms/Shop-Registration Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "శిక్షణార్థి లైసెన్స్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Learner License Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "[పోలీస్ డిపార్ట్‌మెంట్] కొత్త లేదా పునరుద్ధరణ లైసెన్స్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Fresh-or-Renewal-License-Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "[పోలీస్ డిపార్ట్‌మెంట్] సర్టిఫికేట్ జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Issuance-of-Certificate-Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "[పోలీస్ డిపార్ట్‌మెంట్] క్యారెక్టర్ సర్టిఫికేట్ జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Issuance-of-Character-Certificate-Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "[పోలీస్ డిపార్ట్‌మెంట్] ఈవెంట్ / బందోబస్తుకు అనుమతి అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Permission-For-Event-Bandhobust-Application Form.pdf",
+    "category": "లైసెన్సులు మరియు రిజిస్ట్రేషన్లు"
+  },
+  {
+    "name": "ఇంటి స్థలం పట్టా (లేదా) డి-ఫారమ్ యొక్క సారం",
+    "file": "forms/Extract of house site patta (or) D-Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "ఇనామ్ భూములకు ఆక్రమణ హక్కుల ధృవీకరణ పత్రాలు జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Issue of Occupancy Rights Certificates for Inam Lands  Application Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "గ్రామీణ ఇంటి స్థలం పట్టా అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rural-House-Site-Patta-Application-Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "పట్టణ ఇంటి స్థలం పట్టా అప్లికేషన్ ఫారమ్",
+    "file": "forms/Urban-House-Site-Patta-Application-Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "సవరించిన ప్రణాళిక ఆమోదం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Revised-plan-Approval-Application-Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "భవన అనుమతి అప్లికేషన్ ఫారమ్",
+    "file": "forms/Building-Permission-Application-Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "ఆక్రమణ ధృవీకరణ పత్రం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Occupancy-Certificate-Application-Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "ఆస్తి పన్ను చెల్లింపు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Property-Tax-Payment-Application-Form.pdf",
+    "category": "గృహనిర్మాణం మరియు పట్టా / ఆక్రమణ హక్కులు"
+  },
+  {
+    "name": "శ్రీ-బ్రహ్మరాంబ-మల్లికార్జున-స్వామి-సేవ-టికెట్-బుకింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri-Bramarambha-Mallikarjuna-Swamy-Seva-Ticket-Booking Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ-దుర్గ-మల్లేశ్వర-సేవ-టికెట్-బుకింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri-Durga-Malleswara-Seva-Ticket-Booking Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ-వెంకటేశ్వర-స్వామి-సేవ-టికెట్-బుకింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri-Venkateswara-Swamy-Seva-Ticket-Booking Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీకాళహస్తీశ్వర-స్వామివారి-గది బుకింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Srikalahasteeswara-Swamyvari-Room Booking Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ_తిరుపతమ్మ_అమ్మవారి_దేవస్థానం_సేవ_టికెట్_బుకింగ్_అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri_Tirupatamma_Ammavari_Devasthanam_Seva_Ticket_Booking_application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ_వరాహ_లక్ష్మి_నరసింహ_స్వామి_వారి_దేవస్థానం_గది_టికెట్ బుకింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri_Varaha_Lakshmi_Narasimha_Swamy_Vari_Devasthanam ROOM_TICKET Booking Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ_వీర_వెంకట_సత్యనారాయణ_స్వామి గది బుకింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri_Veera_Venkata_Satyanarayana_Swami Room Booking Application form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ_వీర_వెంకట_సత్యనారాయణ_స్వామి_సేవ బుకింగ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri_Veera_Venkata_Satyanarayana_Swami_Seva Booking Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ_వీరేశ్వర_స్వామి_వారి_ఆలయం_మురమళ్ల_తూర్పు_గోదావరి_సేవ_టికెట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sri_Veereshwara_Swami_Vari_Temple_Muramulla_East_Godavari_Seva_Ticket Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "శ్రీ_వెంకటేశ్వర_స్వామి_రూమ్_బుకింగ్ [ద్వారకా_తిరుమల] అప్లికేషన్ ఫారమ్",
+    "file": "forms/SRI_VENKATESWARA_SWAMY_ROOM_BOOKING [DWARAKA_TIRUMALA] Application Form.pdf",
+    "category": "ఆలయం / సేవ / రూమ్ బుకింగ్"
+  },
+  {
+    "name": "వైద్య ఖర్చుల తిరిగి చెల్లింపు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Medical-Reimbursement-Application Form.pdf",
+    "category": "ఆరోగ్యం"
+  },
+  {
+    "name": "సదరం స్లాట్ బుకింగ్ దరఖాస్తు",
+    "file": "forms/Sadaram-Slot-booking-Application.pdf",
+    "category": "ఆరోగ్యం"
+  },
+  {
+    "name": "స్టాండర్డ్ మెడికల్ బోర్డ్ సర్టిఫికేట్",
+    "file": "forms/Standard-Medical-Board-Certificate.pdf",
+    "category": "ఆరోగ్యం"
+  },
+  {
+    "name": "సహారా రీఫండ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sahara-Refund-Application Form.pdf",
+    "category": "ఆరోగ్యం"
+  },
+  {
+    "name": "స్థానిక అధికారుల నియోజకవర్గం కోసం ఓటరు జాబితాలో పేరు చేర్చడానికి దరఖాస్తు [ఫారం 17]",
+    "file": "forms/Application for inclusion of name in the electoral roll for a local authorities' constituency [Form_17].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "గ్రాడ్యుయేట్ల నియోజకవర్గం కోసం ఓటరు జాబితాలో పేరు చేర్చడానికి దావా వేయడానికి దరఖాస్తు [ఫారం 18]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a graduates' constituency [Form-18].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "ఉపాధ్యాయుల నియోజకవర్గం కోసం ఓటరు జాబితాలో పేరు చేర్చడానికి దావా వేయడానికి దరఖాస్తు [ఫారం 19]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a teachers’ constituency [Form-19].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "కొత్త ఓటర్ కార్డు అప్లికేషన్ ఫారమ్ [ఫారమ్స్-6]",
+    "file": "forms/New voter card Application Form [Forms-6].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "ఓటర్ కార్డ్ చిరునామా మార్పు అప్లికేషన్ ఫారమ్ [ఫారమ్స్ 8A]",
+    "file": "forms/Voter Card Address Changing Application Form[Forms8A].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "ఓటర్ కార్డ్ దిద్దుబాటు అప్లికేషన్ ఫారమ్ [ఫారమ్స్-8]",
+    "file": "forms/Voter Card Correction Application Form[Forms-8].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "ఓటర్ కార్డ్ పేరు తొలగింపు అప్లికేషన్ ఫారమ్ [ఫారమ్స్-7]",
+    "file": "forms/Voter card Name Deletion Application Form[Forms-7].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "ఎం.ఎల్.ఏ.ల ద్వారా కౌన్సిల్ ఎన్నికలకు ఓటర్ కార్డ్ నామినేషన్ పేపర్ [ఫారం 2D]",
+    "file": "forms/Voter Card Nomination-Paper-for-Council-Elections-By-MLAs [Form-2D].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "కౌన్సిల్ నియోజకవర్గం కౌన్సిల్ ఎన్నికలకు ఓటర్ కార్డ్ నామినేషన్ పేపర్ [ఫారం 2E]",
+    "file": "forms/Voter Card Nomination-Paper-for-Council-Elections-Council-Constituency [Form-2E].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "లోక్‌సభ ఎన్నికలకు ఓటర్ కార్డ్ నామినేషన్ పేపర్ [ఫారం 2A]",
+    "file": "forms/Voter Card Nomination-Paper-for-Lok-Sabha-Elections [Form-2A].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "రాజ్యసభ ఎన్నికలకు ఓటర్ కార్డ్ నామినేషన్ పేపర్ [ఫారం 2C]",
+    "file": "forms/Voter Card Nomination-Paper-for-Rajya-Sabha-Elections [Form-2C].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "రాష్ట్ర అసెంబ్లీ ఎన్నికలకు ఓటర్ కార్డ్ నామినేషన్ పేపర్ [ఫారం 2B]",
+    "file": "forms/Voter Card Nomination-Paper-for-State-Assembly-Elections [Form-2B].pdf",
+    "category": "ఓటర్ ఐ.డి. మరియు ఎన్నికలు"
+  },
+  {
+    "name": "కొత్త లేదా పునరుద్ధరణ లైసెన్స్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Fresh-or-Renewal-License-Application Form.pdf",
+    "category": "పోలీసు శాఖ"
+  },
+  {
+    "name": "సర్టిఫికేట్ జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Issuance-of-Certificate-Application Form.pdf",
+    "category": "పోలీసు శాఖ"
+  },
+  {
+    "name": "క్యారెక్టర్ సర్టిఫికేట్ జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Issuance-of-Character-Certificate-Application Form.pdf",
+    "category": "పోలీసు శాఖ"
+  },
+  {
+    "name": "ఈవెంట్ / బందోబస్తుకు అనుమతి అప్లికేషన్ ఫారమ్",
+    "file": "forms/[Police Department] Permission-For-Event-Bandhobust-Application Form.pdf",
+    "category": "పోలీసు శాఖ"
+  },
+  {
+    "name": "మరమ్మత్తు లైసెన్స్ అప్లికేషన్ ఫారమ్ కోసం మార్పు",
+    "file": "forms/Alteration-for-Repairing-License Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "డీలర్ లైసెన్స్ అప్లికేషన్ ఫారమ్ మార్పు",
+    "file": "forms/Alteration-of-Dealer-licence Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "తయారీ లైసెన్స్ అప్లికేషన్ ఫారమ్ మార్పు",
+    "file": "forms/Alteration-of-Manufacture-License Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "మానవశక్తి అశ్వశక్తి అప్లికేషన్ ఫారమ్‌లో సవరణలు",
+    "file": "forms/amendments-in-Manpower-Horse-powerApplication-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "వార్షిక తిరిగి చెల్లింపుల అప్లికేషన్ ఫారమ్",
+    "file": "forms/Annual-Returns-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఏ.పి. సేవ ప్రాథమిక వివరాల ఫారమ్",
+    "file": "forms/AP Seva Basic-Details-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "లైసెన్స్ మంజూరు కోసం దరఖాస్తు",
+    "file": "forms/Application-for-Grant-of-Licence-Dealing Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "డి.వై. తాహసిల్దార్ అప్లికేషన్ ఫారమ్ ద్వారా జారీ చేయబడిన ధృవీకరించిన కాపీలు",
+    "file": "forms/Certified-Copies-Issued-by-Dy.Tahsidhar Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఆర్.డి.ఓ. అప్లికేషన్ ఫారమ్ ద్వారా జారీ చేయబడిన ధృవీకరించిన కాపీలు",
+    "file": "forms/Certified-Copies-Issued-by-RDO Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఉప-చట్టం యొక్క ధృవీకరించిన కాపీ మార్చబడిన అప్లికేషన్ ఫారమ్",
+    "file": "forms/Certified-Copy-Of-By-Law-converted Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "రిజిస్ట్రేషన్ డాక్యుమెంట్ మార్పుల ధృవీకరించిన కాపీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Certified-Copy-of-Registration-Document Changes Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "సంస్థలో మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Change-In-Constitution-of-Firm Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "మేనేజర్ అప్లికేషన్ ఫారమ్‌ని మార్చండి",
+    "file": "forms/Change-Manager-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "1 సంవత్సరం సి.డి.ఎం.ఏ. అప్లికేషన్ ఫారమ్ తర్వాత పిల్లల పేరు చేర్పు",
+    "file": "forms/Child-Name-Inclusion-After-1-year-CDMA Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "1 సంవత్సరం సి.డి.ఎం.ఏ. అప్లికేషన్ ఫారమ్ ముందు పిల్లల పేరు చేర్పు",
+    "file": "forms/Child-Name-Inclusion-Before-1-year-CDMA Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "వినియోగదారుల హక్కులు ఏ.పి.సి.పి.డి.సి.ఎల్.",
+    "file": "forms/CONSUMER-RIGHTS-APCPDCL.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "క్రాకర్ లైసెన్స్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Cracker License Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం దరఖాస్తు [సి.ఆర్.ఎస్.] ఫారమ్",
+    "file": "forms/Death certificate-Application[CRS]-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం దిద్దుబాట్లు [సి.డి.ఎం.ఏ.] అప్లికేషన్ ఫారమ్",
+    "file": "forms/Death CertificateCorrections [CDMA] Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం సి.డి.ఎం.ఏ. అప్లికేషన్ ఫారమ్",
+    "file": "forms/Death-Certificate-CDMA Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "మరణ ధృవీకరణ పత్రం మాన్యువల్ ఫారమ్",
+    "file": "forms/Death-Certificate-Manual-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "దూరం సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Distance-Certificate-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ-శ్రామ్ కార్డ్ రిజిస్ట్రేషన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/e-Shram-Card-Registration-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ.బి.సి. సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/EBC-Certificate-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ.సి. ఫారమ్ 1 దరఖాస్తు",
+    "file": "forms/EC-Form-1 Application.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. వర్గం మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Category-Change-Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. వినియోగదారుల ఫిర్యాదుల అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Consumer Complaints Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. లోడ్ మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Load-Change Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. పేరు మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL Name Change Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇ.పి.డి.సి.ఎల్. కొత్త కనెక్షన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/EPDCL New-Connection-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "పెట్రోలియం చట్టం కింద ఎన్.ఓ.సి. సారం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Extract Of NOC Under  Petroleum Act Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "కుటుంబ సభ్యుడు సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Family-Memeber-Certificate-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఏర్పాటుకు ఆర్థిక సహాయం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Financial-Assistance for Forming Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఎఫ్.పి. షాప్ డీలర్‌షిప్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/FP-shop-dealership Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "మరమ్మత్తు లైసెన్స్ మంజూరు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Grant-of-repairing-license Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "వివాహ కారణాల వల్ల గృహ మ్యాపింగ్ సభ్యుడు వలస పంచాయతీ కార్యదర్శి ధృవీకరణ ఫారమ్",
+    "file": "forms/Household Mapping Member-Migration-on-Marriage-Grounds-Panchayat-Secretary-Verification-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "వివాహ కారణాల వల్ల గృహ మ్యాపింగ్ సభ్యుడు వలస చేర్పు ఫారమ్",
+    "file": "forms/Household Mapping-Member-Migration-on-Marriage-Grounds adding form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "గృహ విభజన విడాకుల క్షేత్ర ధృవీకరణ ఫారమ్",
+    "file": "forms/Household-Split [Divorce]-Field-Verification-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "గృహ విభజన వివాహ క్షేత్ర ధృవీకరణ ఫారమ్",
+    "file": "forms/Household-Split [Marriage]-Field-Verification-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఆదాయ సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Income certificate Application-form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "కార్మిక అప్లికేషన్ ఫారమ్ కింద స్థాపన యొక్క ఇంటిగ్రేటెడ్ రిజిస్ట్రేషన్",
+    "file": "forms/Integrated_Registration_of_Establishment_under_Labour Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "పెట్రోలియం ఉత్పత్తుల నిల్వ కోసం ఎన్.ఓ.సి. జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Issue of NOC for storing of Petroleum Products  Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఇనామ్ భూములకు ఆక్రమణ హక్కుల ధృవీకరణ పత్రాలు జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Issue of Occupancy Rights Certificates for Inam Lands  Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఆర్మ్ లైసెన్స్ జారీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Issue-of-Arm-License Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "స్థానిక స్థితి సర్టిఫికేట్ జారీ [విద్యా ప్రయోజనం] అప్లికేషన్ ఫారమ్",
+    "file": "forms/ISSUEANCE-OF-LOCAL-STATUS-CERTIFICATE-APPLICATION-FORM.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఆధార్ నమోదు మరియు నవీకరణ కోసం సహాయక పత్రం జాబితా",
+    "file": "forms/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఖనిజ రాయితీ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Mineral-Concession Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఆదాయ సభ్యుడు లేని సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/No Earning Member Certificate Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ఆస్తి లేని సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/No Property Certificate Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "జనన మరియు మరణ ధృవీకరణ పత్రం కోసం ఎన్.ఓ.సి. దరఖాస్తు",
+    "file": "forms/NOC for Birth and Death certificate-Application.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "శాసనసభ ఎన్నికలకు నామినేషన్ పేపర్ ఫారమ్ 2బి",
+    "file": "forms/Nomination-Paper-for-Legislative-Assembly-Elections [Form-2B].pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "పాన్ కార్డ్ వివరాలు దిద్దుబాటు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Pan card details Correction Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "స్కానింగ్ సెంటర్ అప్లికేషన్ ఫారమ్ కోసం అనుమతి",
+    "file": "forms/Permission-for-Scanning-Centre Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ప్రయాణ్ కార్డ్ దిద్దుబాటు ఫారమ్ [ఎస్.2]",
+    "file": "forms/PRAN Card Correction Form [S2-Form].pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "ప్రజా ఫిర్యాదు నివారణ వ్యవస్థ పి.జి.ఆర్.ఎస్. అప్లికేషన్ ఫారమ్",
+    "file": "forms/Public-Grievance-Redressal-System-PGRS-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "పునరుద్ధరణ లైసెన్స్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Renewal License Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "సినిమా లైసెన్స్ పునరుద్ధరణ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Renewal of Cinema Licence Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "నివాస ధృవీకరణ పత్రం అప్లికేషన్ ఫారమ్",
+    "file": "forms/resident-certificate Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "సవరించిన ప్రణాళిక ఆమోదం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Revised-plan-Approval-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "రైస్ కార్డ్ చిరునామా మార్పు దరఖాస్తు",
+    "file": "forms/Rice-Card-Address-Change-Application.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "రైస్ కార్డ్ వివరాలు మార్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-Details-Change-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ సభ్యుడు చేర్పు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Addition-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ సభ్యుడు తొలగింపు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Deletion-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ విభజన అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Split-Application-Form-1.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "రైస్ కార్డ్ లేదా రేషన్ కార్డ్ లొంగిపోవడం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Rice-Card-or-Ration-Card-Surrender-Application-Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "సదరం స్లాట్ బుకింగ్ దరఖాస్తు",
+    "file": "forms/Sadaram-Slot-booking-Application.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "సహారా రీఫండ్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sahara-Refund-Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "పరిశ్రమల ప్రోత్సాహకాల కమీషనరేట్ ఆమోదం అప్లికేషన్ ఫారమ్",
+    "file": "forms/Sanction-of-incentives-Commisionarate-of-industries Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "షాప్ రిజిస్ట్రేషన్ స్వీయ ప్రకటన ఫారమ్",
+    "file": "forms/Shop Registration-Self-Declaration Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "షాప్ రిజిస్ట్రేషన్ ఫారమ్",
+    "file": "forms/Shop-Registration Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "నైపుణ్యం కలిగిన కార్మికుల సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Skilled-Worker-Certificate Application Form.pdf",
+    "category": "ఇతరాలు / వివిధ"
+  },
+  {
+    "name": "కొత్త పాన్ కార్డ్ అప్లికేషన్ ఫారమ్ [ఫారం_49A]",
+    "file": "forms/New Pan card Application Form [Form_49A].pdf",
+    "category": "పాన్ కార్డ్"
+  },
+  {
+    "name": "ఎన్.ఆర్.ఐ. పాన్ కార్డ్ అప్లికేషన్ ఫారమ్ [ఫారం-49AA]",
+    "file": "forms/NRI Pan Card Application Form [Form-49AA].pdf",
+    "category": "పాన్ కార్డ్"
+  },
+  {
+    "name": "పాన్ కార్డ్ వివరాలు దిద్దుబాటు అప్లికేషన్ ఫారమ్",
+    "file": "forms/Pan card details Correction Application Form.pdf",
+    "category": "పాన్ కార్డ్"
+  },
+  {
+    "name": "ప్రయాణ్ కార్డ్ దిద్దుబాటు ఫారమ్ [ఎస్.2]",
+    "file": "forms/PRAN Card Correction Form [S2-Form].pdf",
+    "category": "పాన్ కార్డ్"
+  },
+  {
+    "name": "4ఎఫ్-లైన్ [భూమి కొలతలు] అప్లికేషన్ ఫారమ్",
+    "file": "forms/4F-Line [Land measurements] Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఆధార్ డొమిసైల్-సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Aadhaar Domicile-Certificate Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఆధార్ [బ్యాంక్-ఈకేవైసీ నవీకరణ] అప్లికేషన్ ఫారమ్",
+    "file": "forms/Aadhaar [Bank-eKYC Updation] Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఆధార్-నమోదు-మరియు-నవీకరణ [5-18 సంవత్సరాలు] అప్లికేషన్ ఫారమ్",
+    "file": "forms/Aadhaar-Enrolment-and-Update [5-18 years] Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఆధార్-నమోదు-మరియు-నవీకరణ [18 సంవత్సరాలు పైబడినవారు] అప్లికేషన్ ఫారమ్",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Above 18-years] Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఆధార్-నమోదు-మరియు-నవీకరణ [5 సంవత్సరాల లోపు వారు] అప్లికేషన్ ఫారమ్",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Below-5-years] Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఆధార్-నమోదు-నవీకరణ-అప్లికేషన్-ఫారమ్ కోసం చిరునామా-సర్టిఫికేట్",
+    "file": "forms/Address-Certificate-for-Aadhar-EnrollmentUpdate-Application-Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "వ్యవసాయ ఆదాయ సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Agricultural income Certificate Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "వ్యవసాయ-భూమి-విలువ-సర్టిఫికేట్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/Agricultural-Land-Value-Certificate Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "లేఅవుట్‌లకు_అప్రోచ్_రోడ్ల_నిర్మాణానికి_ప్రభుత్వ_భూమి_కేటాయింపు (జి.ఓ.ఎం.ఎస్.304) అప్లికేషన్ ఫారమ్",
+    "file": "forms/Allotment_of_Govt_Land_for_Laying_of_approach_roads_to_the_layouts (GO.MS.304) Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "మరమ్మత్తు-లైసెన్స్ అప్లికేషన్ ఫారమ్ కోసం మార్పు",
+    "file": "forms/Alteration-for-Repairing-License Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "డీలర్-లైసెన్స్ అప్లికేషన్ ఫారమ్ మార్పు",
+    "file": "forms/Alteration-of-Dealer-licence Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "తయారీ-లైసెన్స్ అప్లికేషన్ ఫారమ్ మార్పు",
+    "file": "forms/Alteration-of-Manufacture-License Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "మానవశక్తి-అశ్వశక్తి-అప్లికేషన్-ఫారమ్‌లో సవరణలు",
+    "file": "forms/amendments-in-Manpower-Horse-powerApplication-Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "వార్షిక-తిరిగి చెల్లింపుల-అప్లికేషన్-ఫారమ్",
+    "file": "forms/Annual-Returns-Application-Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఏ.పి. సేవ ప్రాథమిక-వివరాలు-ఫారమ్",
+    "file": "forms/AP Seva Basic-Details-Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఏ.పి.-ఫీజు-తిరిగి చెల్లింపు-ఆర్.టి.ఎఫ్.ఎం.టి.ఎఫ్.-ఐదు-దశల-ధృవీకరణ-ఫారమ్",
+    "file": "forms/AP-Fee-Reimbursement-RTFMTF-FIVE-STEP-VERIFICATION-Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఏ.పి.సి.పి.డి.సి.ఎల్.- కొత్త కనెక్షన్ అప్లికేషన్ ఫారమ్",
+    "file": "forms/APCPDCL- New Connection Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "స్థానిక అధికారుల నియోజకవర్గం కోసం ఓటరు జాబితాలో పేరు చేర్చడానికి దరఖాస్తు [ఫారం_17]",
+    "file": "forms/Application for inclusion of name in the electoral roll for a local authorities' constituency [Form_17].pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "గ్రాడ్యుయేట్ల నియోజకవర్గం కోసం ఓటరు జాబితాలో పేరు చేర్చడానికి దావా వేయడానికి దరఖాస్తు [ఫారం-18]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a graduates' constituency [Form-18].pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "ఉపాధ్యాయుల నియోజకవర్గం కోసం ఓటరు జాబితాలో పేరు చేర్చడానికి దావా వేయడానికి దరఖాస్తు [ఫారం-19]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a teachers’ constituency [Form-19].pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "లైసెన్స్-మంజూరు-కోసం-దరఖాస్తు-అప్లికేషన్ ఫారమ్",
+    "file": "forms/Application-for-Grant-of-Licence-Dealing Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "జనన-దరఖాస్తు-ఫారమ్-సి.ఆర్.ఎస్.",
+    "file": "forms/Birth-application-form-crs.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "జనన-ధృవీకరణ పత్రం దిద్దుబాట్లు [సి.డి.ఎం.ఏ.] అప్లికేషన్ ఫారమ్",
+    "file": "forms/Birth-Certificate Corrections [CDMA] Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "జనన-ధృవీకరణ పత్రం-సి.డి.ఎం.ఏ. అప్లికేషన్ ఫారమ్",
+    "file": "forms/Birth-Certificate-CDMA Application Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  },
+  {
+    "name": "జనన-ధృవీకరణ పత్రం [మాన్యువల్]-అప్లికేషన్-ఫారమ్",
+    "file": "forms/Birth-Certificate[Manual]-Application-Form.pdf",
+    "category": "అన్ని ఫారమ్‌లు"
+  }
+]

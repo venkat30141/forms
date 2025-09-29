@@ -1,0 +1,1272 @@
+[
+  {
+    "name": "आधार अधिवास-प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Aadhaar Domicile-Certificate Application Form.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "आधार बैंक ईकेवाईसी अद्यतनीकरण आवेदन फॉर्म",
+    "file": "forms/Aadhaar [Bank-eKYC Updation] Application Form.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "आधार नामांकन और अद्यतन (5-18 वर्ष)",
+    "file": "forms/Aadhaar-Enrolment-and-Update [5-18 years] Application Form.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "आधार नामांकन और अद्यतन (18 वर्ष से अधिक)",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Above 18-years] Application Form.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "आधार नामांकन और अद्यतन (5 वर्ष से कम)",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Below-5-years] Application Form.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "आधार नामांकन / अद्यतन के लिए पता प्रमाण पत्र",
+    "file": "forms/Address-Certificate-for-Aadhar-EnrollmentUpdate-Application-Form.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "आधार नामांकन और अद्यतन के लिए सहायक दस्तावेजों की सूची",
+    "file": "forms/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "राइस कार्ड में गलत आधार सुधार",
+    "file": "forms/Wrong-Aadhaar-Correction-in-Rice-Card.pdf",
+    "category": "आधार"
+  },
+  {
+    "name": "4F-लाइन [भूमि माप] आवेदन फॉर्म",
+    "file": "forms/4F-Line [Land measurements] Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "कृषि आय प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Agricultural income Certificate Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "कृषि भूमि मूल्य प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Agricultural-Land-Value-Certificate Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "लेआउट के लिए संपर्क सड़कों के बिछाने के लिए सरकारी भूमि का आवंटन (जीओ.एमएस.304)",
+    "file": "forms/Allotment_of_Govt_Land_for_Laying_of_approach_roads_to_the_layouts (GO.MS.304) Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "कम्प्यूटरीकृत अदंगल आवेदन फॉर्म",
+    "file": "forms/Computerised Adangal Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "वर्तमान अदंगल आवेदन फॉर्म",
+    "file": "forms/Current Adangal Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "फसल किसान अधिकार कार्ड (सीसीआरसी) आवेदन फॉर्म (अंग्रेजी)",
+    "file": "forms/Crop-Cultivator Rights Card [CCRC]-APPLICATION-FORM(english).pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "फसल किसान अधिकार कार्ड (सीसीआरसी) आवेदन फॉर्म (तेलुगु)",
+    "file": "forms/Crop-Cultivator Rights Card [CCRC]-APPLICATION-FORM(Telugu).pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "ई-पासबुक आवेदन फॉर्म",
+    "file": "forms/E-Pass-Book Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "ग्राम सर्वेक्षक आवेदन द्वारा पृष्ठांकन प्रमाण पत्र",
+    "file": "forms/Endorsement-Certificate-by-Village-Surveyor Application.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "एफ-लाइन [भूमि माप] नया आवेदन फॉर्म",
+    "file": "forms/F-line [Land measurements] New-application-form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "भूमि आवंटन योजना (जीओ.एमएस नंबर 225) आवेदन फॉर्म",
+    "file": "forms/Land-Allotment-Scheme-GOMS-No-225-Application-form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "भूमि रूपांतरण (नया जीओ एमएस नंबर 98) आवेदन फॉर्म",
+    "file": "forms/Land-Conversion-New-GO-MS-No-98-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "गैर-कृषि भूमि में भूमि रूपांतरण (जीओ.एमएस.नंबर 227) आवेदन फॉर्म",
+    "file": "forms/Land-Conversion-to Non Agricultural Land [GOMS.No.227] Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "भूमि अभिलेखों में मोबाइल नंबर और पट्टादार आधार सीडिंग आवेदन फॉर्म",
+    "file": "forms/Mobile Number and Pattadar Aadhaar Seeding In Land Records Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "म्युटेशन और टाइटल डीड सह पट्टादार पासबुक आवेदन फॉर्म",
+    "file": "forms/Mutation-and-Title-Deed-Cum-Pattadar-PassBook-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "सुधारों के लिए म्युटेशन आवेदन फॉर्म",
+    "file": "forms/Mutation-For-Corrections-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "म्यूटेशन चेकलिस्ट फॉर्म",
+    "file": "forms/Mutations_CheckList Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "पंत नमोडु (फार्म पंजीकरण) आवेदन फॉर्म",
+    "file": "forms/Panta-Namodu-Application-Form (or) Farm-Registration-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "पट्टा उप-विभाजन ऑटो म्युटेशन प्रक्रिया फॉर्म",
+    "file": "forms/Patta sub-division Auto Mutation process Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "कृषि/पेयजल कुएं की खुदाई के लिए अनुमति आवेदन फॉर्म",
+    "file": "forms/Permission for Digging a Agricultural well Drinking Water Well Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "कब्जा प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Possession-Certificate-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "आरओआर-1बी आवेदन फॉर्म",
+    "file": "forms/ROR-1B-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "ग्रामीण घर साइट पट्टा आवेदन फॉर्म",
+    "file": "forms/Rural-House-Site-Patta-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "टाइटल डीड सह पट्टादार पासबुक आवेदन फॉर्म",
+    "file": "forms/Title Deed cum Pattadar Pass Book Application Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "शहरी घर साइट पट्टा आवेदन फॉर्म",
+    "file": "forms/Urban-House-Site-Patta-Application-Form.pdf",
+    "category": "भूमि और कृषि"
+  },
+  {
+    "name": "जन्म आवेदन फॉर्म (सीआरएस)",
+    "file": "forms/Birth-application-form-crs.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "जन्म प्रमाण पत्र सुधार (सीडीएमए) आवेदन फॉर्म",
+    "file": "forms/Birth-Certificate Corrections [CDMA] Application Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "जन्म प्रमाण पत्र सीडीएमए आवेदन फॉर्म",
+    "file": "forms/Birth-Certificate-CDMA Application Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "जन्म प्रमाण पत्र (मैनुअल) आवेदन फॉर्म",
+    "file": "forms/Birth-Certificate[Manual]-Application-Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र आवेदन (सीआरएस)",
+    "file": "forms/Death certificate-Application[CRS]-Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र सुधार (सीडीएमए) आवेदन फॉर्म",
+    "file": "forms/Death CertificateCorrections [CDMA] Application Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र सीडीएमए आवेदन फॉर्म",
+    "file": "forms/Death-Certificate-CDMA Application Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र मैनुअल फॉर्म",
+    "file": "forms/Death-Certificate-Manual-Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "जन्म प्रमाण पत्र के विलंबित पंजीकरण आवेदन फॉर्म",
+    "file": "forms/Late Registration of Birth Certificate-Application Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र के विलंबित पंजीकरण आवेदन फॉर्म",
+    "file": "forms/Late-Registration-of-Death Certificate-Application-Form.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "जन्म और मृत्यु प्रमाण पत्र के लिए एनओसी आवेदन",
+    "file": "forms/NOC for Birth and Death certificate-Application.pdf",
+    "category": "जन्म और मृत्यु प्रमाण पत्र"
+  },
+  {
+    "name": "जाति प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Caste certificate-Application-Form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "जाति-आय ओबीसी सामान्य आवेदन फॉर्म",
+    "file": "forms/Caste-Income-OBC Common Application-Form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "जाति-आय ओबीसी चेकलिस्ट",
+    "file": "forms/Caste-Income-OBC-Check-List.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "ईबीसी प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/EBC-Certificate-Application-Form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "ओबीसी प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/OBC certificate Application-form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "कोई कमाऊ सदस्य प्रमाण पत्र आवेदन फॉर्म नहीं",
+    "file": "forms/No Earning Member Certificate Application Form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "कोई संपत्ति प्रमाण पत्र आवेदन फॉर्म नहीं",
+    "file": "forms/No Property Certificate Application Form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "आय प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Income certificate Application-form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "परिवार सदस्य प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Family-Memeber-Certificate-Application-Form.pdf",
+    "category": "जाति और आय प्रमाण पत्र"
+  },
+  {
+    "name": "नया राइस कार्ड या राशन कार्ड आवेदन फॉर्म",
+    "file": "forms/New-Rice-Card-or-Ration-Card-Application-Form-1.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड पता परिवर्तन आवेदन",
+    "file": "forms/Rice-Card-Address-Change-Application.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड विवरण परिवर्तन आवेदन फॉर्म",
+    "file": "forms/Rice-Card-Details-Change-Application-Form.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड सदस्य जोड़ आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Addition-Application-Form.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड सदस्य विलोपन आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Deletion-Application-Form.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड विभाजन आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Split-Application-Form-1.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड समर्पण आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Surrender-Application-Form.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड आवेदन फॉर्म में सदस्य विलोपन",
+    "file": "forms/Member-Deletion-in-Rice-Card-Application-Form.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "राइस कार्ड में गलत आधार सुधार",
+    "file": "forms/Wrong-Aadhaar-Correction-in-Rice-Card.pdf",
+    "category": "राशन / राइस कार्ड"
+  },
+  {
+    "name": "एपीसीपीडीसीएल नया कनेक्शन आवेदन फॉर्म",
+    "file": "forms/APCPDCL- New Connection Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एपीसीपीडीसीएल उपभोक्ता अधिकार",
+    "file": "forms/CONSUMER-RIGHTS-APCPDCL.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "सीपीडीसीएल एचवीडीएस पंजीकरण फॉर्म",
+    "file": "forms/CPDCL-HVDS Registration Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एपीसीपीडीसीएल एलटी आवेदन फॉर्म",
+    "file": "forms/LT-Application-Form-APCPDCL.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एपीसीपीडीसीएल मीटरिंग, बिलिंग और शिकायत फॉर्म",
+    "file": "forms/Metering-Billing-and-other-Complaints-form APCPDCL Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "ईपीडीसीएल श्रेणी परिवर्तन आवेदन फॉर्म",
+    "file": "forms/EPDCL Category-Change-Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "ईपीडीसीएल उपभोक्ता शिकायत आवेदन फॉर्म",
+    "file": "forms/EPDCL Consumer Complaints Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "ईपीडीसीएल लोड परिवर्तन आवेदन फॉर्म",
+    "file": "forms/EPDCL Load-Change Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "ईपीडीसीएल नाम परिवर्तन आवेदन फॉर्म",
+    "file": "forms/EPDCL Name Change Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "ईपीडीसीएल नया कनेक्शन आवेदन फॉर्म",
+    "file": "forms/EPDCL New-Connection-Application-Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एसपीडीसीएल श्रेणी परिवर्तन आवेदन फॉर्म",
+    "file": "forms/SPDCL Category-Change Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एसपीडीसीएल श्रेणी लोड परिवर्तन आवेदन फॉर्म",
+    "file": "forms/SPDCL Category-Load-Change Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एसपीडीसीएल एलटी या एचटी शीर्षक स्थानांतरण सेवा आवेदन फॉर्म",
+    "file": "forms/SPDCL LT or HT Title-Transfer-service Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एसपीडीसीएल मीटरिंग, बिलिंग और शिकायत फॉर्म",
+    "file": "forms/SPDCL Metering2CBilling-and-other-Complaints-form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एसपीडीसीएल नाम परिवर्तन आवेदन फॉर्म",
+    "file": "forms/SPDCL Name-Change Application Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एसपीडीसीएल नया कनेक्शन एलटी आवेदन फॉर्म",
+    "file": "forms/SPDCL New Connection [LT] -Application-Form.pdf",
+    "category": "बिजली"
+  },
+  {
+    "name": "एपी शुल्क प्रतिपूर्ति आरटीएफएमटीएफ पांच चरण सत्यापन फॉर्म",
+    "file": "forms/AP-Fee-Reimbursement-RTFMTF-FIVE-STEP-VERIFICATION-Form.pdf",
+    "category": "शिक्षा"
+  },
+  {
+    "name": "जॉब कार्ड आवेदन",
+    "file": "forms/Job-Card-Application-1.pdf",
+    "category": "शिक्षा"
+  },
+  {
+    "name": "छात्र प्रतिपूर्ति ट्यूशन फीस (आरटीएफ) 6 चरण आवेदन फॉर्म",
+    "file": "forms/Student Reimbursement Tution Fee [RTF] 6 step Application Form.pdf",
+    "category": "शिक्षा"
+  },
+  {
+    "name": "तल्लिकी वंदनम शिकायत फॉर्म",
+    "file": "forms/Talliki vandhanam grievance form.pdf",
+    "category": "शिक्षा"
+  },
+  {
+    "name": "[चंद्रन्ना-बीमा] विकलांगता राहत आवेदन फॉर्म",
+    "file": "forms/[CHANDRANNA-BIMA] Disability-Relief-Application-Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[चंद्रन्ना-बीमा] पूछताछ रिपोर्ट आवेदन फॉर्म",
+    "file": "forms/[CHANDRANNA-BIMA] Enquiry-Report Application Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[चंद्रन्ना-बीमा] आकस्मिक मृत्यु के लिए आवेदन फॉर्म",
+    "file": "forms/[CHANDRANNA-BIMA] For Accidental-Death Application-Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[चंद्रन्ना-बीमा] मृत्यु के लिए आवेदन फॉर्म",
+    "file": "forms/[CHANDRANNA-BIMA] For death Application Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[चंद्रन्ना-बीमा] अंतिम संस्कार शुल्क के लिए 10,000 रुपये आवेदन फॉर्म",
+    "file": "forms/[CHANDRANNA-BIMA] Rs-10000 For Funaral-charges Application Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[एनटीआर-भरोसा] मोची कल्याण आवेदन फॉर्म",
+    "file": "forms/[NTR-Bharosa] Cobbler-Welfare-Application Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[एनटीआर-भरोसा] डप्पू कलाकार आवेदन फॉर्म",
+    "file": "forms/[NTR-Bharosa] Dappu-Artists-Application-Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[एनटीआर-भरोसा] डप्पू कलाकार स्व-घोषणा फॉर्म",
+    "file": "forms/[NTR-Bharosa] Dappu-Artists-Self-Declaration-Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[एनटीआर-भरोसा] पेंशन फील्ड सत्यापन आवेदन फॉर्म",
+    "file": "forms/[NTR-Bharosa] Pension-Field-Verification Application Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[एनटीआर-भरोसा] एकल महिला कल्याण आवेदन फॉर्म",
+    "file": "forms/[NTR-Bharosa] Single-Women-Welfare Application Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "[एनटीआर-भरोसा] पेंशन आवेदन फॉर्म",
+    "file": "forms/[NTR-Bharosa]-Pension-Application-Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "पीएम-किसान आवेदन फॉर्म",
+    "file": "forms/PM-Kisan-Application-Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "वरिष्ठ नागरिक कार्ड आवेदन फॉर्म",
+    "file": "forms/Senior-Citizen-Card-Application-Form.pdf",
+    "category": "पेंशन और कल्याण"
+  },
+  {
+    "name": "मरम्मत लाइसेंस आवेदन फॉर्म के लिए परिवर्तन",
+    "file": "forms/Alteration-for-Repairing-License Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "डीलर लाइसेंस आवेदन फॉर्म का परिवर्तन",
+    "file": "forms/Alteration-of-Dealer-licence Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "निर्माण लाइसेंस आवेदन फॉर्म का परिवर्तन",
+    "file": "forms/Alteration-of-Manufacture-License Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "जनशक्ति अश्वशक्ति आवेदन फॉर्म में संशोधन",
+    "file": "forms/amendments-in-Manpower-Horse-powerApplication-Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "लाइसेंस आवेदन फॉर्म प्रदान करने के लिए आवेदन",
+    "file": "forms/Application-for-Grant-of-Licence-Dealing Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "पटाखा लाइसेंस आवेदन फॉर्म",
+    "file": "forms/Cracker License Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "एफपी दुकान डीलरशिप आवेदन फॉर्म",
+    "file": "forms/FP-shop-dealership Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "मरम्मत लाइसेंस आवेदन फॉर्म का अनुदान",
+    "file": "forms/Grant-of-repairing-license Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "श्रम आवेदन फॉर्म के तहत प्रतिष्ठान का एकीकृत पंजीकरण",
+    "file": "forms/Integrated_Registration_of_Establishment_under_Labour Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "हथियार लाइसेंस आवेदन फॉर्म का मुद्दा",
+    "file": "forms/Issue-of-Arm-License Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "नवीनीकरण लाइसेंस आवेदन फॉर्म",
+    "file": "forms/Renewal License Application-Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "सिनेमा लाइसेंस आवेदन फॉर्म का नवीनीकरण",
+    "file": "forms/Renewal of Cinema Licence Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "दुकान पंजीकरण स्व-घोषणा फॉर्म",
+    "file": "forms/Shop Registration-Self-Declaration Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "दुकान पंजीकरण फॉर्म",
+    "file": "forms/Shop-Registration Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "शिक्षार्थी लाइसेंस आवेदन फॉर्म",
+    "file": "forms/Learner License Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "[पुलिस विभाग] ताजा या नवीनीकरण लाइसेंस आवेदन फॉर्म",
+    "file": "forms/[Police Department] Fresh-or-Renewal-License-Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "[पुलिस विभाग] प्रमाण पत्र आवेदन फॉर्म का मुद्दा",
+    "file": "forms/[Police Department] Issuance-of-Certificate-Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "[पुलिस विभाग] चरित्र प्रमाण पत्र आवेदन फॉर्म का मुद्दा",
+    "file": "forms/[Police Department] Issuance-of-Character-Certificate-Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "[पुलिस विभाग] घटना / बंदोबस्त आवेदन फॉर्म के लिए अनुमति",
+    "file": "forms/[Police Department] Permission-For-Event-Bandhobust-Application Form.pdf",
+    "category": "लाइसेंस और पंजीकरण"
+  },
+  {
+    "name": "घर साइट पट्टा का अर्क (या) डी-फॉर्म",
+    "file": "forms/Extract of house site patta (or) D-Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "ईनाम भूमि आवेदन फॉर्म के लिए अधिभोग अधिकार प्रमाण पत्र का मुद्दा",
+    "file": "forms/Issue of Occupancy Rights Certificates for Inam Lands  Application Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "ग्रामीण घर साइट पट्टा आवेदन फॉर्म",
+    "file": "forms/Rural-House-Site-Patta-Application-Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "शहरी घर साइट पट्टा आवेदन फॉर्म",
+    "file": "forms/Urban-House-Site-Patta-Application-Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "संशोधित योजना अनुमोदन आवेदन फॉर्म",
+    "file": "forms/Revised-plan-Approval-Application-Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "भवन अनुमति आवेदन फॉर्म",
+    "file": "forms/Building-Permission-Application-Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "अधिभोग प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Occupancy-Certificate-Application-Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "संपत्ति कर भुगतान आवेदन फॉर्म",
+    "file": "forms/Property-Tax-Payment-Application-Form.pdf",
+    "category": "आवास और पट्टा / अधिभोग अधिकार"
+  },
+  {
+    "name": "श्री-ब्रमारंभ-मल्लिकार्जुन-स्वामी-सेवा-टिकट-बुकिंग आवेदन फॉर्म",
+    "file": "forms/Sri-Bramarambha-Mallikarjuna-Swamy-Seva-Ticket-Booking Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री-दुर्गा-मल्लेश्वरा-सेवा-टिकट-बुकिंग आवेदन फॉर्म",
+    "file": "forms/Sri-Durga-Malleswara-Seva-Ticket-Booking Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री-वेंकटेश्वर-स्वामी-सेवा-टिकट-बुकिंग आवेदन फॉर्म",
+    "file": "forms/Sri-Venkateswara-Swamy-Seva-Ticket-Booking Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्रीकालहस्तीस्वरा-स्वामीवारी-कक्ष बुकिंग आवेदन फॉर्म",
+    "file": "forms/Srikalahasteeswara-Swamyvari-Room Booking Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री_तिरुपतम्मा_अम्मावरी_देवस्थानम_सेवा_टिकट_बुकिंग_आवेदन फॉर्म",
+    "file": "forms/Sri_Tirupatamma_Ammavari_Devasthanam_Seva_Ticket_Booking_application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री_वरहा_लक्ष्मी_नरसिम्हा_स्वामी_वरी_देवस्थानम_रूम_टिकट बुकिंग आवेदन फॉर्म",
+    "file": "forms/Sri_Varaha_Lakshmi_Narasimha_Swamy_Vari_Devasthanam ROOM_TICKET Booking Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री_वीरा_वेंकट_सत्यनारायण_स्वामी कक्ष बुकिंग आवेदन फॉर्म",
+    "file": "forms/Sri_Veera_Venkata_Satyanarayana_Swami Room Booking Application form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री_वीरा_वेंकट_सत्यनारायण_स्वामी_सेवा बुकिंग आवेदन फॉर्म",
+    "file": "forms/Sri_Veera_Venkata_Satyanarayana_Swami_Seva Booking Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री_वीरेस्वरा_स्वामी_वारी_मंदिर_मुरामल्ला_पूर्वी_गोदावरी_सेवा_टिकट आवेदन फॉर्म",
+    "file": "forms/Sri_Veereshwara_Swami_Vari_Temple_Muramulla_East_Godavari_Seva_Ticket Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "श्री_वेंकटेश्वर_स्वामी_रूम_बुकिंग [द्वारका_तिरुमाला] आवेदन फॉर्म",
+    "file": "forms/SRI_VENKATESWARA_SWAMY_ROOM_BOOKING [DWARAKA_TIRUMALA] Application Form.pdf",
+    "category": "मंदिर / सेवा / कक्ष बुकिंग"
+  },
+  {
+    "name": "चिकित्सा प्रतिपूर्ति आवेदन फॉर्म",
+    "file": "forms/Medical-Reimbursement-Application Form.pdf",
+    "category": "स्वास्थ्य"
+  },
+  {
+    "name": "सदाराम स्लॉट बुकिंग आवेदन",
+    "file": "forms/Sadaram-Slot-booking-Application.pdf",
+    "category": "स्वास्थ्य"
+  },
+  {
+    "name": "मानक मेडिकल बोर्ड प्रमाण पत्र",
+    "file": "forms/Standard-Medical-Board-Certificate.pdf",
+    "category": "स्वास्थ्य"
+  },
+  {
+    "name": "सहारा रिफंड आवेदन फॉर्म",
+    "file": "forms/Sahara-Refund-Application Form.pdf",
+    "category": "स्वास्थ्य"
+  },
+  {
+    "name": "स्थानीय अधिकारियों के निर्वाचन क्षेत्र के लिए मतदाता सूची में नाम शामिल करने के लिए आवेदन [फॉर्म 17]",
+    "file": "forms/Application for inclusion of name in the electoral roll for a local authorities' constituency [Form_17].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "स्नातकों के निर्वाचन क्षेत्र के लिए मतदाता सूची में नाम शामिल करने के लिए दावा करने के लिए आवेदन [फॉर्म 18]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a graduates' constituency [Form-18].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "शिक्षकों के निर्वाचन क्षेत्र के लिए मतदाता सूची में नाम शामिल करने के लिए दावा करने के लिए आवेदन [फॉर्म 19]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a teachers’ constituency [Form-19].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "नया मतदाता कार्ड आवेदन फॉर्म [फॉर्म्स-6]",
+    "file": "forms/New voter card Application Form [Forms-6].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "मतदाता कार्ड पता बदलने का आवेदन फॉर्म [फॉर्म्स 8A]",
+    "file": "forms/Voter Card Address Changing Application Form[Forms8A].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "मतदाता कार्ड सुधार आवेदन फॉर्म [फॉर्म्स-8]",
+    "file": "forms/Voter Card Correction Application Form[Forms-8].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "मतदाता कार्ड नाम विलोपन आवेदन फॉर्म [फॉर्म्स-7]",
+    "file": "forms/Voter card Name Deletion Application Form[Forms-7].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "एमएलए द्वारा परिषद चुनावों के लिए मतदाता कार्ड नामांकन पत्र [फॉर्म 2D]",
+    "file": "forms/Voter Card Nomination-Paper-for-Council-Elections-By-MLAs [Form-2D].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "परिषद निर्वाचन क्षेत्र के लिए मतदाता कार्ड नामांकन पत्र [फॉर्म 2E]",
+    "file": "forms/Voter Card Nomination-Paper-for-Council-Elections-Council-Constituency [Form-2E].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "लोकसभा चुनावों के लिए मतदाता कार्ड नामांकन पत्र [फॉर्म 2A]",
+    "file": "forms/Voter Card Nomination-Paper-for-Lok-Sabha-Elections [Form-2A].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "राज्यसभा चुनावों के लिए मतदाता कार्ड नामांकन पत्र [फॉर्म 2C]",
+    "file": "forms/Voter Card Nomination-Paper-for-Rajya-Sabha-Elections [Form-2C].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "राज्य विधानसभा चुनावों के लिए मतदाता कार्ड नामांकन पत्र [फॉर्म 2B]",
+    "file": "forms/Voter Card Nomination-Paper-for-State-Assembly-Elections [Form-2B].pdf",
+    "category": "मतदाता आईडी और चुनाव"
+  },
+  {
+    "name": "ताजा या नवीनीकरण लाइसेंस आवेदन फॉर्म",
+    "file": "forms/[Police Department] Fresh-or-Renewal-License-Application Form.pdf",
+    "category": "पुलिस विभाग"
+  },
+  {
+    "name": "प्रमाण पत्र आवेदन फॉर्म का मुद्दा",
+    "file": "forms/[Police Department] Issuance-of-Certificate-Application Form.pdf",
+    "category": "पुलिस विभाग"
+  },
+  {
+    "name": "चरित्र प्रमाण पत्र आवेदन फॉर्म का मुद्दा",
+    "file": "forms/[Police Department] Issuance-of-Character-Certificate-Application Form.pdf",
+    "category": "पुलिस विभाग"
+  },
+  {
+    "name": "घटना / बंदोबस्त आवेदन फॉर्म के लिए अनुमति",
+    "file": "forms/[Police Department] Permission-For-Event-Bandhobust-Application Form.pdf",
+    "category": "पुलिस विभाग"
+  },
+  {
+    "name": "मरम्मत लाइसेंस आवेदन फॉर्म के लिए परिवर्तन",
+    "file": "forms/Alteration-for-Repairing-License Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "डीलर लाइसेंस आवेदन फॉर्म का परिवर्तन",
+    "file": "forms/Alteration-of-Dealer-licence Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "निर्माण लाइसेंस आवेदन फॉर्म का परिवर्तन",
+    "file": "forms/Alteration-of-Manufacture-License Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "जनशक्ति अश्वशक्ति आवेदन फॉर्म में संशोधन",
+    "file": "forms/amendments-in-Manpower-Horse-powerApplication-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "वार्षिक रिटर्न आवेदन फॉर्म",
+    "file": "forms/Annual-Returns-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "एपी सेवा मूल विवरण फॉर्म",
+    "file": "forms/AP Seva Basic-Details-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "लाइसेंस प्रदान करने के लिए आवेदन",
+    "file": "forms/Application-for-Grant-of-Licence-Dealing Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "उप. तहसीलदार आवेदन फॉर्म द्वारा जारी प्रमाणित प्रतियां",
+    "file": "forms/Certified-Copies-Issued-by-Dy.Tahsidhar Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "आरडीओ आवेदन फॉर्म द्वारा जारी प्रमाणित प्रतियां",
+    "file": "forms/Certified-Copies-Issued-by-RDO Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "उप-कानून का प्रमाणित प्रतिलिपि परिवर्तित आवेदन फॉर्म",
+    "file": "forms/Certified-Copy-Of-By-Law-converted Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "पंजीकरण दस्तावेज़ परिवर्तन का प्रमाणित प्रतिलिपि आवेदन फॉर्म",
+    "file": "forms/Certified-Copy-of-Registration-Document Changes Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "फर्म आवेदन फॉर्म के संविधान में परिवर्तन",
+    "file": "forms/Change-In-Constitution-of-Firm Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "प्रबंधक आवेदन फॉर्म बदलें",
+    "file": "forms/Change-Manager-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "1 साल सीडीएमए आवेदन फॉर्म के बाद बच्चे का नाम शामिल करना",
+    "file": "forms/Child-Name-Inclusion-After-1-year-CDMA Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "1 साल सीडीएमए आवेदन फॉर्म से पहले बच्चे का नाम शामिल करना",
+    "file": "forms/Child-Name-Inclusion-Before-1-year-CDMA Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "उपभोक्ता अधिकार एपीसीपीडीसीएल",
+    "file": "forms/CONSUMER-RIGHTS-APCPDCL.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "पटाखा लाइसेंस आवेदन फॉर्म",
+    "file": "forms/Cracker License Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र आवेदन [सीआरएस] फॉर्म",
+    "file": "forms/Death certificate-Application[CRS]-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र सुधार [सीडीएमए] आवेदन फॉर्म",
+    "file": "forms/Death CertificateCorrections [CDMA] Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र सीडीएमए आवेदन फॉर्म",
+    "file": "forms/Death-Certificate-CDMA Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "मृत्यु प्रमाण पत्र मैनुअल फॉर्म",
+    "file": "forms/Death-Certificate-Manual-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "दूरी प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Distance-Certificate-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ई-श्रम कार्ड पंजीकरण आवेदन फॉर्म",
+    "file": "forms/e-Shram-Card-Registration-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईबीसी प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/EBC-Certificate-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईसी फॉर्म 1 आवेदन",
+    "file": "forms/EC-Form-1 Application.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईपीडीसीएल श्रेणी परिवर्तन आवेदन फॉर्म",
+    "file": "forms/EPDCL Category-Change-Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईपीडीसीएल उपभोक्ता शिकायत आवेदन फॉर्म",
+    "file": "forms/EPDCL Consumer Complaints Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईपीडीसीएल लोड परिवर्तन आवेदन फॉर्म",
+    "file": "forms/EPDCL Load-Change Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईपीडीसीएल नाम परिवर्तन आवेदन फॉर्म",
+    "file": "forms/EPDCL Name Change Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईपीडीसीएल नया कनेक्शन आवेदन फॉर्म",
+    "file": "forms/EPDCL New-Connection-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "पेट्रोलियम अधिनियम आवेदन फॉर्म के तहत एनओसी का अर्क",
+    "file": "forms/Extract Of NOC Under  Petroleum Act Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "परिवार सदस्य प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Family-Memeber-Certificate-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "गठन आवेदन फॉर्म के लिए वित्तीय सहायता",
+    "file": "forms/Financial-Assistance for Forming Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "एफपी दुकान डीलरशिप आवेदन फॉर्म",
+    "file": "forms/FP-shop-dealership Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "मरम्मत लाइसेंस आवेदन फॉर्म का अनुदान",
+    "file": "forms/Grant-of-repairing-license Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "घरेलू मैपिंग सदस्य विवाह आधार पंचायत सचिव सत्यापन फॉर्म पर प्रवासन",
+    "file": "forms/Household Mapping Member-Migration-on-Marriage-Grounds-Panchayat-Secretary-Verification-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "घरेलू मैपिंग सदस्य विवाह आधार जोड़ फॉर्म पर प्रवासन",
+    "file": "forms/Household Mapping-Member-Migration-on-Marriage-Grounds adding form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "घरेलू स्प्लिट तलाक फील्ड सत्यापन फॉर्म",
+    "file": "forms/Household-Split [Divorce]-Field-Verification-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "घरेलू स्प्लिट विवाह फील्ड सत्यापन फॉर्म",
+    "file": "forms/Household-Split [Marriage]-Field-Verification-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "आय प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Income certificate Application-form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "श्रम आवेदन फॉर्म के तहत प्रतिष्ठान का एकीकृत पंजीकरण",
+    "file": "forms/Integrated_Registration_of_Establishment_under_Labour Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "पेट्रोलियम उत्पादों के भंडारण के लिए एनओसी आवेदन फॉर्म का मुद्दा",
+    "file": "forms/Issue of NOC for storing of Petroleum Products  Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "ईनाम भूमि आवेदन फॉर्म के लिए अधिभोग अधिकार प्रमाण पत्र का मुद्दा",
+    "file": "forms/Issue of Occupancy Rights Certificates for Inam Lands  Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "हथियार लाइसेंस आवेदन फॉर्म का मुद्दा",
+    "file": "forms/Issue-of-Arm-License Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "स्थानीय स्थिति प्रमाण पत्र का मुद्दा [शैक्षिक उद्देश्य] आवेदन फॉर्म",
+    "file": "forms/ISSUEANCE-OF-LOCAL-STATUS-CERTIFICATE-APPLICATION-FORM.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "आधार नामांकन और अद्यतन के लिए सहायक दस्तावेज़ की सूची",
+    "file": "forms/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "खनिज रियायत आवेदन फॉर्म",
+    "file": "forms/Mineral-Concession Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "कोई कमाऊ सदस्य प्रमाण पत्र आवेदन फॉर्म नहीं",
+    "file": "forms/No Earning Member Certificate Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "कोई संपत्ति प्रमाण पत्र आवेदन फॉर्म नहीं",
+    "file": "forms/No Property Certificate Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "जन्म और मृत्यु प्रमाण पत्र के लिए एनओसी आवेदन",
+    "file": "forms/NOC for Birth and Death certificate-Application.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "विधानसभा चुनावों के लिए नामांकन पत्र फॉर्म 2 बी",
+    "file": "forms/Nomination-Paper-for-Legislative-Assembly-Elections [Form-2B].pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "पैन कार्ड विवरण सुधार आवेदन फॉर्म",
+    "file": "forms/Pan card details Correction Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "स्कैनिंग सेंटर आवेदन फॉर्म के लिए अनुमति",
+    "file": "forms/Permission-for-Scanning-Centre Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "प्राण कार्ड सुधार फॉर्म [एस 2]",
+    "file": "forms/PRAN Card Correction Form [S2-Form].pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "सार्वजनिक शिकायत निवारण प्रणाली पीजीआरएस आवेदन फॉर्म",
+    "file": "forms/Public-Grievance-Redressal-System-PGRS-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "नवीनीकरण लाइसेंस आवेदन फॉर्म",
+    "file": "forms/Renewal License Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "सिनेमा लाइसेंस आवेदन फॉर्म का नवीनीकरण",
+    "file": "forms/Renewal of Cinema Licence Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "निवासी प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/resident-certificate Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "संशोधित योजना अनुमोदन आवेदन फॉर्म",
+    "file": "forms/Revised-plan-Approval-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "राइस कार्ड पता परिवर्तन आवेदन",
+    "file": "forms/Rice-Card-Address-Change-Application.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "राइस कार्ड विवरण परिवर्तन आवेदन फॉर्म",
+    "file": "forms/Rice-Card-Details-Change-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड सदस्य जोड़ आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Addition-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड सदस्य विलोपन आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Member-Deletion-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड विभाजन आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Split-Application-Form-1.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "राइस कार्ड या राशन कार्ड समर्पण आवेदन फॉर्म",
+    "file": "forms/Rice-Card-or-Ration-Card-Surrender-Application-Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "सदाराम स्लॉट बुकिंग आवेदन",
+    "file": "forms/Sadaram-Slot-booking-Application.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "सहारा रिफंड आवेदन फॉर्म",
+    "file": "forms/Sahara-Refund-Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "उद्योग आवेदन फॉर्म के प्रोत्साहन आयुक्त की मंजूरी",
+    "file": "forms/Sanction-of-incentives-Commisionarate-of-industries Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "दुकान पंजीकरण स्व-घोषणा फॉर्म",
+    "file": "forms/Shop Registration-Self-Declaration Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "दुकान पंजीकरण फॉर्म",
+    "file": "forms/Shop-Registration Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "कुशल श्रमिक प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Skilled-Worker-Certificate Application Form.pdf",
+    "category": "अन्य / विविध"
+  },
+  {
+    "name": "नया पैन कार्ड आवेदन फॉर्म [फॉर्म_49A]",
+    "file": "forms/New Pan card Application Form [Form_49A].pdf",
+    "category": "पैन कार्ड"
+  },
+  {
+    "name": "एनआरआई पैन कार्ड आवेदन फॉर्म [फॉर्म-49AA]",
+    "file": "forms/NRI Pan Card Application Form [Form-49AA].pdf",
+    "category": "पैन कार्ड"
+  },
+  {
+    "name": "पैन कार्ड विवरण सुधार आवेदन फॉर्म",
+    "file": "forms/Pan card details Correction Application Form.pdf",
+    "category": "पैन कार्ड"
+  },
+  {
+    "name": "प्राण कार्ड सुधार फॉर्म [एस 2]",
+    "file": "forms/PRAN Card Correction Form [S2-Form].pdf",
+    "category": "पैन कार्ड"
+  },
+  {
+    "name": "4F-लाइन [भूमि माप] आवेदन फॉर्म",
+    "file": "forms/4F-Line [Land measurements] Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "आधार अधिवास-प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Aadhaar Domicile-Certificate Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "आधार [बैंक-ईकेवाईसी अद्यतन] आवेदन फॉर्म",
+    "file": "forms/Aadhaar [Bank-eKYC Updation] Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "आधार-नामांकन-और-अद्यतन [5-18 वर्ष] आवेदन फॉर्म",
+    "file": "forms/Aadhaar-Enrolment-and-Update [5-18 years] Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "आधार-नामांकन-और-अद्यतन [18 वर्ष से अधिक] आवेदन फॉर्म",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Above 18-years] Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "आधार-नामांकन-और-अद्यतन [5 वर्ष से कम] आवेदन फॉर्म",
+    "file": "forms/Aadhaar-Enrolment-and-Update [Below-5-years] Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "पता-प्रमाण पत्र-आधार-नामांकन-अद्यतन-आवेदन-फॉर्म के लिए",
+    "file": "forms/Address-Certificate-for-Aadhar-EnrollmentUpdate-Application-Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "कृषि आय प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Agricultural income Certificate Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "कृषि-भूमि-मूल्य-प्रमाण पत्र आवेदन फॉर्म",
+    "file": "forms/Agricultural-Land-Value-Certificate Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "लेआउट के लिए संपर्क सड़कों के बिछाने के लिए सरकारी_भूमि_का_आवंटन (जीओ.एमएस.304) आवेदन फॉर्म",
+    "file": "forms/Allotment_of_Govt_Land_for_Laying_of_approach_roads_to_the_layouts (GO.MS.304) Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "मरम्मत-लाइसेंस आवेदन फॉर्म के लिए परिवर्तन",
+    "file": "forms/Alteration-for-Repairing-License Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "डीलर-लाइसेंस आवेदन फॉर्म का परिवर्तन",
+    "file": "forms/Alteration-of-Dealer-licence Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "निर्माण-लाइसेंस आवेदन फॉर्म का परिवर्तन",
+    "file": "forms/Alteration-of-Manufacture-License Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "जनशक्ति-अश्वशक्ति-आवेदन-फॉर्म में संशोधन",
+    "file": "forms/amendments-in-Manpower-Horse-powerApplication-Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "वार्षिक-रिटर्न-आवेदन-फॉर्म",
+    "file": "forms/Annual-Returns-Application-Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "एपी सेवा मूल-विवरण-फॉर्म",
+    "file": "forms/AP Seva Basic-Details-Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "एपी-शुल्क-प्रतिपूर्ति-आरटीएफएमटीएफ-पांच-चरण-सत्यापन-फॉर्म",
+    "file": "forms/AP-Fee-Reimbursement-RTFMTF-FIVE-STEP-VERIFICATION-Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "एपीसीपीडीसीएल- नया कनेक्शन आवेदन फॉर्म",
+    "file": "forms/APCPDCL- New Connection Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "एक स्थानीय अधिकारियों के निर्वाचन क्षेत्र के लिए मतदाता सूची में नाम शामिल करने के लिए आवेदन [फॉर्म_17]",
+    "file": "forms/Application for inclusion of name in the electoral roll for a local authorities' constituency [Form_17].pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "स्नातकों के निर्वाचन क्षेत्र के लिए मतदाता सूची में नाम शामिल करने के लिए दावा करने के लिए आवेदन [फॉर्म-18]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a graduates' constituency [Form-18].pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "शिक्षकों के निर्वाचन क्षेत्र के लिए मतदाता सूची में नाम शामिल करने के लिए दावा करने के लिए आवेदन [फॉर्म-19]",
+    "file": "forms/Application to Claim for inclusion of name in the electoral roll for a teachers’ constituency [Form-19].pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "लाइसेंस-प्रदान-करने के लिए-आवेदन-आवेदन फॉर्म",
+    "file": "forms/Application-for-Grant-of-Licence-Dealing Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "जन्म-आवेदन-फॉर्म-सीआरएस",
+    "file": "forms/Birth-application-form-crs.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "जन्म-प्रमाण पत्र सुधार [सीडीएमए] आवेदन फॉर्म",
+    "file": "forms/Birth-Certificate Corrections [CDMA] Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "जन्म-प्रमाण पत्र-सीडीएमए आवेदन फॉर्म",
+    "file": "forms/Birth-Certificate-CDMA Application Form.pdf",
+    "category": "सभी फॉर्म"
+  },
+  {
+    "name": "जन्म-प्रमाण पत्र [मैनुअल]-आवेदन-फॉर्म",
+    "file": "forms/Birth-Certificate[Manual]-Application-Form.pdf",
+    "category": "सभी फॉर्म"
+  }
+]
