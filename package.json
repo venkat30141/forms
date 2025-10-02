@@ -1,15 +1,21 @@
 {
+  "homepage": "https://venkat30141.github.io/Forms-app",
+
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "dev": "vite",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
   "name": "forms-app",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
-  },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "vosk-browser": "^0.0.8"

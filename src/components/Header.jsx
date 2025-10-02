@@ -4,7 +4,7 @@ function Header() {
   return (
     <header className="govt-header">
       <div className="header-left">
-        <img src="/images/CM_AP_LOGO.png" alt="Left Logo" className="header-img" />
+        <img src="/images/chandrababu.naidu.jpg" alt="Left Logo" className="header-img" />
       </div>
       <div className="header-center">
         <img src="/images/AP_NEW_LOGO.png" alt="Center Logo" className="header-logo" />

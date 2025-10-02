@@ -608,3 +608,63 @@ button, .btn {
   color: #555;
   margin-top: 6px;
 }
+.category-bar {
+  display: flex;
+  gap: 10px;
+}
+
+.category-bar button {
+  padding: 8px 12px;
+  border: none;
+  background: #df7205;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.category-bar button.active {
+  background: black;
+  color: white;
+  font-weight: bold;
+}
+.category-dropdown-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-toggle {
+  padding: 8px 14px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  min-width: 140px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.dropdown-item {
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+  background: #f2f2f2;
+}
+
+.dropdown-item.active {
+  background: black;
+  color: white;
+  font-weight: bold;
+}
